@@ -1,0 +1,12 @@
+HTTrack3.52-0 launched on Mon, 21 Dec 2026 15:48:59 at https://onlyfans.com/sofiaclarkoficialvip +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "ru, en, *" https://onlyfans.com/sofiaclarkoficialvip#httrack-bundle=onlyfans.com -O1 "C:\Мои Web Сайты\Sophia" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:49:29	Error: 	"Not Found" (404) at link https://onlyfans.com/chart.js (from https://static2.onlyfans.com/static/prod/f/202612181411-3969ebaa88/chunk-vendors-9e586584.js)
+
+HTTrack Website Copier/3.52-0 mirror complete in 30 seconds : 137 links scanned, 134 files written (13417562 bytes overall) [10669246 bytes received at 355641 bytes/sec], 12789799 bytes transferred using HTTP compression in 69 files, ratio 77%, 22.8 requests per connection
+(1 errors, 0 warnings, 0 messages)
